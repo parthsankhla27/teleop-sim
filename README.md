@@ -18,7 +18,6 @@ This project involved the development of a real-time teleoperation pipeline for 
 
 ## Implementation Notes
 - The project was executed entirely in a simulation environment using the Unitree URDF.
-- No physical hardware was used during the development or testing phases.
 - The pipeline was developed and tested using VS Code on a Windows environment.
 
 ---
