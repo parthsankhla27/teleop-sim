@@ -21,4 +21,4 @@ This project involved the development of a real-time teleoperation pipeline for 
 - The pipeline was developed and tested using VS Code on a Windows environment.
 
 ---
-This project is part of my academic portfolio for Autonomous Systems & Robotics Engineering at Illinois Institute of Technology.
+This project is part of my academic portfolio for Autonomous Systems & Robotics at Illinois Institute of Technology.
